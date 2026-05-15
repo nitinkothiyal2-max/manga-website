@@ -1,0 +1,56 @@
+{
+  "app": {
+    "name": "MangaVerse",
+    "tagline": "आपका एनिमे और मंगा का स्वर्ग"
+  },
+  "nav": {
+    "home": "होम",
+    "trending": "ट्रेंडिंग",
+    "categories": "कैटेगरी",
+    "search": "खोज",
+    "login": "लॉगिन",
+    "signup": "साइन अप",
+    "logout": "लॉगआउट",
+    "admin": "एडमिन पैनल"
+  },
+  "home": {
+    "latestManga": "नवीनतम मंगा",
+    "trendingNow": "अभी ट्रेंडिंग",
+    "popularComics": "लोकप्रिय कॉमिक्स",
+    "viewAll": "सभी देखें",
+    "readNow": "अभी पढ़ें"
+  },
+  "reader": {
+    "chapter": "अध्याय",
+    "previous": "पिछला",
+    "next": "अगला",
+    "fullscreen": "पूर्णस्क्रीन",
+    "verticalScroll": "लंबवत स्क्रॉल",
+    "horizontalScroll": "क्षैतिज स्क्रॉल"
+  },
+  "admin": {
+    "title": "एडमिन पैनल",
+    "uploadManga": "मंगा अपलोड करें",
+    "manageManga": "मंगा प्रबंधित करें",
+    "uploadChapter": "अध्याय अपलोड करें",
+    "dashboard": "डैशबोर्ड",
+    "statistics": "आंकड़े"
+  },
+  "auth": {
+    "email": "ईमेल",
+    "password": "पासवर्ड",
+    "username": "उपयोगकर्ता नाम",
+    "confirmPassword": "पासवर्ड की पुष्टि करें",
+    "login": "लॉगिन",
+    "signup": "साइन अप",
+    "forgotPassword": "पासवर्ड भूल गए?",
+    "noAccount": "खाता नहीं है?",
+    "haveAccount": "पहले से खाता है?"
+  },
+  "messages": {
+    "success": "सफल!",
+    "error": "त्रुटि हुई",
+    "loading": "लोड हो रहा है...",
+    "noData": "कोई डेटा उपलब्ध नहीं"
+  }
+}

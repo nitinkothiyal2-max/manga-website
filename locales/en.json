@@ -1,0 +1,56 @@
+{
+  "app": {
+    "name": "MangaVerse",
+    "tagline": "Your Gateway to Anime & Manga"
+  },
+  "nav": {
+    "home": "Home",
+    "trending": "Trending",
+    "categories": "Categories",
+    "search": "Search",
+    "login": "Login",
+    "signup": "Sign Up",
+    "logout": "Logout",
+    "admin": "Admin Panel"
+  },
+  "home": {
+    "latestManga": "Latest Manga",
+    "trendingNow": "Trending Now",
+    "popularComics": "Popular Comics",
+    "viewAll": "View All",
+    "readNow": "Read Now"
+  },
+  "reader": {
+    "chapter": "Chapter",
+    "previous": "Previous",
+    "next": "Next",
+    "fullscreen": "Fullscreen",
+    "verticalScroll": "Vertical Scroll",
+    "horizontalScroll": "Horizontal Scroll"
+  },
+  "admin": {
+    "title": "Admin Panel",
+    "uploadManga": "Upload Manga",
+    "manageManga": "Manage Manga",
+    "uploadChapter": "Upload Chapter",
+    "dashboard": "Dashboard",
+    "statistics": "Statistics"
+  },
+  "auth": {
+    "email": "Email",
+    "password": "Password",
+    "username": "Username",
+    "confirmPassword": "Confirm Password",
+    "login": "Login",
+    "signup": "Sign Up",
+    "forgotPassword": "Forgot Password?",
+    "noAccount": "Don't have an account?",
+    "haveAccount": "Already have an account?"
+  },
+  "messages": {
+    "success": "Success!",
+    "error": "Error occurred",
+    "loading": "Loading...",
+    "noData": "No data available"
+  }
+}
